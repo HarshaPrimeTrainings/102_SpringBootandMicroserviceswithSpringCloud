@@ -9,10 +9,10 @@ public class User {
 	private Integer uid;
 	private String name;
 	 
-	@Autowired //field level injeciton
+	//@Autowired //field level injeciton
 	private Adress addr;
 	
-	//@Autowired // constructor injection
+	@Autowired // constructor injection
 	User(Adress addr){
 		this.addr = addr;
 	}
@@ -41,7 +41,7 @@ public class User {
 	
 	@Override
 	public String toString() {
-		return "User [uid=" + uid + ", name=" + name + "]";
+		return "User [uid=" + uid + ", name=" + name + ", addr=" + addr + "]";
 	}
 	
 	
