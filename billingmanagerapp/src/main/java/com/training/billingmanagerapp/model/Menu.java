@@ -2,6 +2,7 @@ package com.training.billingmanagerapp.model;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.IntStream;
 
 import org.springframework.stereotype.Component;
 
@@ -48,6 +49,9 @@ public class Menu {
 			System.out.println(id+"."+it);
 			id++;
 		}
+		// java 8 
+		//IntStream.range(0, items.size()).forEach(i->System.out.println((i+1)+"."+items.get(i)));
+		
 	}
 	
 }
